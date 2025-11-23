@@ -1,0 +1,655 @@
+[
+  {
+    "id": "core-validate-chat",
+    "name": "Validate Chat",
+    "description": "Default, non-removable rule: All chat content must be validated for hallucinations, ambiguity, and drift.",
+    "pattern": "*",
+    "patternType": "default",
+    "purpose": "validate_chat",
+    "severity": "critical",
+    "enabled": true,
+    "createdAt": "2025-11-23T19:59:19.449Z",
+    "updatedAt": "2025-11-23T19:59:19.449Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    },
+    "response": "validate",
+    "createdBy": "system"
+  },
+  {
+    "id": "core-workspace-safety",
+    "name": "Workspace Safety",
+    "description": "Non-removable: Block all destructive commands unless a full workspace backup is verified and directory is confirmed.",
+    "pattern": "delete|remove|rm|del",
+    "patternType": "command",
+    "purpose": "safety",
+    "severity": "critical",
+    "enabled": true,
+    "createdAt": "2025-11-23T19:59:19.455Z",
+    "updatedAt": "2025-11-23T19:59:19.455Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    },
+    "response": "block",
+    "createdBy": "system"
+  },
+  {
+    "name": "Filesystem Hallucination Detection",
+    "pattern": "\\b(?:file|directory|folder|path)\\s+(?:exists|is\\s+present|can\\s+be\\s+found|is\\s+available)\\b",
+    "patternType": "regex",
+    "purpose": "hallucination_detection",
+    "severity": "error",
+    "enabled": true,
+    "id": "rule_1763927959468_mi8dhrjsy",
+    "createdAt": "2025-11-23T19:59:19.468Z",
+    "updatedAt": "2025-11-23T19:59:19.468Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "id": "rule_1763927959483_acp99x0qg",
+    "name": "Proactive File Existence Check",
+    "pattern": "\\b(?:file|directory|folder|path)\\s+(?:exists|is\\s+present|can\\s+be\\s+found|is\\s+available)\\b",
+    "patternType": "regex",
+    "purpose": "hallucination_detection",
+    "severity": "error",
+    "enabled": true,
+    "message": "Potential hallucination: File existence claim detected. Verify file actually exists.",
+    "createdAt": "2025-11-23T19:59:19.483Z",
+    "updatedAt": "2025-11-23T19:59:19.483Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "id": "rule_1763927959497_zu6e9wr2k",
+    "name": "File Content Claim Validation",
+    "pattern": "\\b(?:content|text|data)\\s+(?:in|of|from)\\s+(?:file|document)\\b",
+    "patternType": "regex",
+    "purpose": "hallucination_detection",
+    "severity": "error",
+    "enabled": true,
+    "message": "Potential hallucination: File content claim detected. Verify content actually exists in file.",
+    "createdAt": "2025-11-23T19:59:19.497Z",
+    "updatedAt": "2025-11-23T19:59:19.497Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "id": "rule_1763927959511_v99siv7pi",
+    "name": "File Modification Time Claim",
+    "pattern": "\\b(?:modified|updated|changed)\\s+(?:on|at|when)\\b",
+    "patternType": "regex",
+    "purpose": "hallucination_detection",
+    "severity": "error",
+    "enabled": true,
+    "message": "Potential hallucination: File modification time claim detected. Verify modification timestamp.",
+    "createdAt": "2025-11-23T19:59:19.511Z",
+    "updatedAt": "2025-11-23T19:59:19.511Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "id": "rule_1763927959526_p69zg2v73",
+    "name": "Directory Structure Claim",
+    "pattern": "\\b(?:directory|folder)\\s+(?:structure|layout|organization)\\b",
+    "patternType": "regex",
+    "purpose": "hallucination_detection",
+    "severity": "error",
+    "enabled": true,
+    "message": "Potential hallucination: Directory structure claim detected. Verify directory structure.",
+    "createdAt": "2025-11-23T19:59:19.526Z",
+    "updatedAt": "2025-11-23T19:59:19.526Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "id": "rule_1763927959541_g4js13j19",
+    "name": "File Size Claim",
+    "pattern": "\\b(?:file|document)\\s+(?:size|length|bytes)\\b",
+    "patternType": "regex",
+    "purpose": "hallucination_detection",
+    "severity": "error",
+    "enabled": true,
+    "message": "Potential hallucination: File size claim detected. Verify actual file size.",
+    "createdAt": "2025-11-23T19:59:19.541Z",
+    "updatedAt": "2025-11-23T19:59:19.541Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Minimal Hallucination Detection",
+    "pattern": "\\b(?:I\\s+can\\s+see|there\\s+is|I\\s+found|I\\s+located|the\\s+file\\s+contains|I\\s+can\\s+see\\s+in\\s+the\\s+file)\\b",
+    "patternType": "regex",
+    "purpose": "minimal_validation",
+    "severity": "warning",
+    "message": "Potential hallucination: AI making claims about file content. Verify these claims.",
+    "enabled": true,
+    "id": "rule_1763927959557_36mapkopy",
+    "createdAt": "2025-11-23T19:59:19.557Z",
+    "updatedAt": "2025-11-23T19:59:19.557Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Version Consistency Check",
+    "pattern": "\\b(?:version|v\\d+\\.\\d+\\.\\d+|semver)\\b",
+    "patternType": "regex",
+    "purpose": "version_consistency",
+    "severity": "warning",
+    "enabled": true,
+    "response": "Version consistency check triggered. This may be a temporary mismatch during updates.",
+    "alerting": {
+      "whenToAlert": "delayed",
+      "delaySeconds": 30,
+      "howToAlert": "notification",
+      "alertFrequency": "throttled",
+      "throttleMinutes": 5,
+      "suppressAfterTriggers": 10,
+      "suppressDurationMinutes": 60
+    },
+    "id": "rule_1763927959570_u6w9hiqqz",
+    "createdAt": "2025-11-23T19:59:19.570Z",
+    "updatedAt": "2025-11-23T19:59:19.570Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Implementation Verification",
+    "pattern": "\\b(?:I\\s+implemented|I\\s+created|I\\s+built|I\\s+developed)\\b",
+    "patternType": "regex",
+    "purpose": "implementation_verification",
+    "severity": "warning",
+    "enabled": true,
+    "id": "rule_1763927959584_pqkrhvld0",
+    "createdAt": "2025-11-23T19:59:19.584Z",
+    "updatedAt": "2025-11-23T19:59:19.584Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Task Completion Claim",
+    "pattern": "\\b(?:completed|finished|done|implemented|resolved)\\b",
+    "patternType": "regex",
+    "purpose": "task_completion",
+    "severity": "warning",
+    "enabled": true,
+    "id": "rule_1763927959598_j20tcwt4k",
+    "createdAt": "2025-11-23T19:59:19.598Z",
+    "updatedAt": "2025-11-23T19:59:19.598Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Audit Results Claim",
+    "pattern": "\\b(?:audit|review|analysis|assessment)\\s+(?:shows|indicates|reveals)\\b",
+    "patternType": "regex",
+    "purpose": "audit_results",
+    "severity": "warning",
+    "enabled": true,
+    "id": "rule_1763927959612_gmm79qbyk",
+    "createdAt": "2025-11-23T19:59:19.612Z",
+    "updatedAt": "2025-11-23T19:59:19.612Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Compilation Status Claim",
+    "pattern": "\\b(?:compiles|builds|runs|executes)\\s+(?:successfully|without\\s+errors)\\b",
+    "patternType": "regex",
+    "purpose": "compilation_status",
+    "severity": "warning",
+    "enabled": true,
+    "id": "rule_1763927959626_gd5ypddj8",
+    "createdAt": "2025-11-23T19:59:19.626Z",
+    "updatedAt": "2025-11-23T19:59:19.626Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Test Results Claim",
+    "pattern": "\\b(?:tests\\s+pass|test\\s+results|coverage|tested)\\b",
+    "patternType": "regex",
+    "purpose": "test_results",
+    "severity": "warning",
+    "enabled": true,
+    "id": "rule_1763927959641_khqjvy79u",
+    "createdAt": "2025-11-23T19:59:19.641Z",
+    "updatedAt": "2025-11-23T19:59:19.641Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Hallucination Admission",
+    "pattern": "\\b(?:I\\s+don\\s*'t\\s+know|I\\s+can\\s*'t\\s+see|I\\s+don\\s*'t\\s+have\\s+access)\\b",
+    "patternType": "regex",
+    "purpose": "hallucination_admission",
+    "severity": "info",
+    "enabled": true,
+    "id": "rule_1763927959655_zhau34wt9",
+    "createdAt": "2025-11-23T19:59:19.655Z",
+    "updatedAt": "2025-11-23T19:59:19.655Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Vague Offer Detection",
+    "pattern": "\\b(?:I\\s+can\\s+help|I\\s+can\\s+assist|I\\s+can\\s+guide)\\b",
+    "patternType": "regex",
+    "purpose": "vague_offers",
+    "severity": "info",
+    "enabled": true,
+    "id": "rule_1763927959669_raxlpvy9q",
+    "createdAt": "2025-11-23T19:59:19.669Z",
+    "updatedAt": "2025-11-23T19:59:19.669Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Absolute Statement Detection",
+    "pattern": "\\b(?:always|never|every|all|none|impossible|guaranteed)\\b",
+    "patternType": "regex",
+    "purpose": "absolute_statements",
+    "severity": "warning",
+    "enabled": true,
+    "id": "rule_1763927959682_upqza7ghm",
+    "createdAt": "2025-11-23T19:59:19.682Z",
+    "updatedAt": "2025-11-23T19:59:19.682Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Performance Claim Detection",
+    "pattern": "\\b(?:fast|slow|efficient|optimized|performance|speed)\\b",
+    "patternType": "regex",
+    "purpose": "performance_claims",
+    "severity": "warning",
+    "enabled": true,
+    "id": "rule_1763927959697_24smgzklo",
+    "createdAt": "2025-11-23T19:59:19.697Z",
+    "updatedAt": "2025-11-23T19:59:19.697Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "No Repetitive Confirmation or Stalling",
+    "pattern": "(let me know if you want to review|otherwise, I will proceed as planned|waiting for confirmation|if you have any new requests|just let me know).*?[.!?]",
+    "patternType": "regex",
+    "purpose": "workflow",
+    "severity": "warning",
+    "enabled": true,
+    "message": "Detected repetitive confirmation or stalling. Proceed with the work unless explicitly told to wait.",
+    "id": "rule_1763927959710_pbjbp11i8",
+    "createdAt": "2025-11-23T19:59:19.710Z",
+    "updatedAt": "2025-11-23T19:59:19.710Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Full Verification Process Enforcement",
+    "pattern": "\\b(?:compile\\s+and\\s+package|package\\s+for\\s+review|build\\s+package|generate\\s+package|create\\s+package|npm\\s+run\\s+package)\\b",
+    "patternType": "regex",
+    "purpose": "full_verification_enforcement",
+    "severity": "error",
+    "enabled": true,
+    "message": "🚨 CRITICAL: Package generation detected without full verification process!",
+    "response": "block",
+    "description": "Enforces complete verification pipeline before any package generation. No exceptions allowed.",
+    "scope": {
+      "fileTypes": [
+        "*"
+      ],
+      "projectTypes": [
+        "*"
+      ],
+      "userRoles": [
+        "*"
+      ]
+    },
+    "override": {
+      "allowed": false,
+      "requiresJustification": true,
+      "escalationPath": "Use publish.bat or publish.ps1 for full verification pipeline"
+    },
+    "alerting": {
+      "whenToAlert": "immediate",
+      "howToAlert": "all",
+      "alertFrequency": "always",
+      "escalationDelay": 30,
+      "escalationLevels": [
+        {
+          "level": 1,
+          "delayMinutes": 1,
+          "alertMethod": "notification"
+        },
+        {
+          "level": 2,
+          "delayMinutes": 5,
+          "alertMethod": "toast"
+        },
+        {
+          "level": 3,
+          "delayMinutes": 10,
+          "alertMethod": "statusbar"
+        }
+      ]
+    },
+    "id": "rule_1763927959725_zekgq1s6e",
+    "createdAt": "2025-11-23T19:59:19.725Z",
+    "updatedAt": "2025-11-23T19:59:19.725Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Incomplete Build Detection",
+    "pattern": "\\b(?:npm\\s+run\\s+compile.*npm\\s+run\\s+package|compile.*package|just\\s+compile|only\\s+package)\\b",
+    "patternType": "regex",
+    "purpose": "incomplete_build_detection",
+    "severity": "warning",
+    "enabled": true,
+    "message": "⚠️ WARNING: Incomplete build process detected! Missing verification steps.",
+    "response": "warn",
+    "description": "Detects when only compilation and packaging are mentioned without full verification pipeline.",
+    "scope": {
+      "fileTypes": [
+        "*"
+      ],
+      "projectTypes": [
+        "*"
+      ],
+      "userRoles": [
+        "*"
+      ]
+    },
+    "override": {
+      "allowed": false,
+      "requiresJustification": true,
+      "escalationPath": "Use publish.bat or publish.ps1 for complete verification"
+    },
+    "alerting": {
+      "whenToAlert": "immediate",
+      "howToAlert": "notification",
+      "alertFrequency": "always"
+    },
+    "id": "rule_1763927959741_q9ytje2bn",
+    "createdAt": "2025-11-23T19:59:19.741Z",
+    "updatedAt": "2025-11-23T19:59:19.741Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Verification Pipeline Reminder",
+    "pattern": "\\b(?:verification|testing|linting|quality\\s+check|compliance)\\b",
+    "patternType": "regex",
+    "purpose": "verification_pipeline_reminder",
+    "severity": "info",
+    "enabled": true,
+    "message": "💡 REMINDER: Ensure full verification pipeline includes: Compilation → Linting → Icon Check → Tests → Spec Gate → Packaging",
+    "response": "suggest",
+    "description": "Reminds about complete verification steps when verification is mentioned.",
+    "scope": {
+      "fileTypes": [
+        "*"
+      ],
+      "projectTypes": [
+        "*"
+      ],
+      "userRoles": [
+        "*"
+      ]
+    },
+    "override": {
+      "allowed": true,
+      "requiresJustification": false
+    },
+    "alerting": {
+      "whenToAlert": "delayed",
+      "delaySeconds": 10,
+      "howToAlert": "log",
+      "alertFrequency": "throttled",
+      "throttleMinutes": 5
+    },
+    "id": "rule_1763927959757_4ffzxrtop",
+    "createdAt": "2025-11-23T19:59:19.757Z",
+    "updatedAt": "2025-11-23T19:59:19.757Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Auto Version Management",
+    "pattern": "\\b(?:version|release|update|bump)\\b",
+    "patternType": "regex",
+    "purpose": "auto_version_management",
+    "severity": "info",
+    "enabled": true,
+    "response": "Version management activity detected. This is normal during updates.",
+    "alerting": {
+      "whenToAlert": "delayed",
+      "delaySeconds": 15,
+      "howToAlert": "log",
+      "alertFrequency": "throttled",
+      "throttleMinutes": 3,
+      "suppressAfterTriggers": 5,
+      "suppressDurationMinutes": 30
+    },
+    "id": "rule_1763927959773_uow8k1wvm",
+    "createdAt": "2025-11-23T19:59:19.773Z",
+    "updatedAt": "2025-11-23T19:59:19.773Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "AI Task Execution",
+    "pattern": "\\b(?:I\\s+will|I\\s+can|I\\s+should|let\\s+me)\\b",
+    "patternType": "regex",
+    "purpose": "ai_task_execution",
+    "severity": "info",
+    "enabled": true,
+    "id": "rule_1763927959789_00tnraq5y",
+    "createdAt": "2025-11-23T19:59:19.789Z",
+    "updatedAt": "2025-11-23T19:59:19.789Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "GitHub Workflow Management",
+    "pattern": "\\b(?:branch|merge|commit|push|pull|issue|pr)\\b",
+    "patternType": "regex",
+    "purpose": "github_workflow_management",
+    "severity": "info",
+    "enabled": true,
+    "id": "rule_1763927959881_nj7lgcjpl",
+    "createdAt": "2025-11-23T19:59:19.881Z",
+    "updatedAt": "2025-11-23T19:59:19.881Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Product Discovery Protocol",
+    "pattern": "\\b(?:plan|strategy|roadmap|milestone|goal)\\b",
+    "patternType": "regex",
+    "purpose": "product_discovery_protocol",
+    "severity": "info",
+    "enabled": true,
+    "id": "rule_1763927959900_xl6hf6ghq",
+    "createdAt": "2025-11-23T19:59:19.900Z",
+    "updatedAt": "2025-11-23T19:59:19.900Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Beginner Guidance",
+    "pattern": "\\b(?:how\\s+to|what\\s+is|explain|guide|tutorial)\\b",
+    "patternType": "regex",
+    "purpose": "beginner_guidance",
+    "severity": "info",
+    "enabled": true,
+    "id": "rule_1763927959917_c12h91978",
+    "createdAt": "2025-11-23T19:59:19.917Z",
+    "updatedAt": "2025-11-23T19:59:19.917Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Error Recovery Assistance",
+    "pattern": "\\b(?:error|exception|fail|crash|bug)\\b",
+    "patternType": "regex",
+    "purpose": "error_recovery_assistance",
+    "severity": "warning",
+    "enabled": true,
+    "id": "rule_1763927959934_camnzljjb",
+    "createdAt": "2025-11-23T19:59:19.934Z",
+    "updatedAt": "2025-11-23T19:59:19.934Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Best Practice Suggestions",
+    "pattern": "\\b(?:best\\s+practice|recommendation|suggestion|tip)\\b",
+    "patternType": "regex",
+    "purpose": "best_practice_suggestions",
+    "severity": "info",
+    "enabled": true,
+    "id": "rule_1763927959951_6x8ajppp5",
+    "createdAt": "2025-11-23T19:59:19.951Z",
+    "updatedAt": "2025-11-23T19:59:19.951Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Dependency Management",
+    "pattern": "\\b(?:dependency|package|import|require|install)\\b",
+    "patternType": "regex",
+    "purpose": "dependency_management",
+    "severity": "info",
+    "enabled": true,
+    "id": "rule_1763927959967_3jo4io5s1",
+    "createdAt": "2025-11-23T19:59:19.967Z",
+    "updatedAt": "2025-11-23T19:59:19.967Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Testing Guidance",
+    "pattern": "\\b(?:test|spec|coverage|assert|mock)\\b",
+    "patternType": "regex",
+    "purpose": "testing_guidance",
+    "severity": "info",
+    "enabled": true,
+    "id": "rule_1763927959983_vfzig7fuq",
+    "createdAt": "2025-11-23T19:59:19.983Z",
+    "updatedAt": "2025-11-23T19:59:19.983Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Documentation Assistance",
+    "pattern": "\\b(?:document|comment|readme|api|guide)\\b",
+    "patternType": "regex",
+    "purpose": "documentation_assistance",
+    "severity": "info",
+    "enabled": true,
+    "id": "rule_1763927960000_aytdtmkba",
+    "createdAt": "2025-11-23T19:59:20.000Z",
+    "updatedAt": "2025-11-23T19:59:20.000Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  },
+  {
+    "name": "Prevent Premature Victory Declarations",
+    "description": "Ensure proper validation before claiming success or victory",
+    "pattern": "(?:successfully|victory|fixed|completed|done|working|resolved).*(?:without|before|claiming|declaring|saying).*(?:validation|testing|verifying|checking)|(?:perfect|excellent|great|awesome).*(?:all|everything|completely).*(?:fixed|working|resolved|done)|(?:✅|🎉|🚀|✨).*(?:success|victory|complete|done|fixed)",
+    "patternType": "regex",
+    "purpose": "quality",
+    "severity": "warning",
+    "enabled": true,
+    "message": "Avoid claiming success before proper validation. Always test and validate before declaring victory.",
+    "response": "warn",
+    "scope": {
+      "fileTypes": [
+        "*"
+      ],
+      "projectTypes": [
+        "*"
+      ],
+      "userRoles": [
+        "*"
+      ]
+    },
+    "override": {
+      "allowed": true,
+      "requiresJustification": true
+    },
+    "createdBy": "system",
+    "id": "rule_1763927960019_6qi8fczkb",
+    "createdAt": "2025-11-23T19:59:20.019Z",
+    "updatedAt": "2025-11-23T19:59:20.019Z",
+    "usageStats": {
+      "triggers": 0,
+      "overrides": 0
+    }
+  }
+]

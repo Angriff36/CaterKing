@@ -1,0 +1,434 @@
+[
+  {
+    "timestamp": "2025-11-23T19:59:19.429Z",
+    "level": "info",
+    "message": "No Project Management Extension found, using basic project tracking",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.430Z",
+    "level": "info",
+    "message": "Detected 142 installed extensions",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.436Z",
+    "level": "info",
+    "message": "Detected 142 installed extensions",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.443Z",
+    "level": "info",
+    "message": "Detected 142 installed extensions",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.449Z",
+    "level": "warn",
+    "message": "Core rule 'Validate Chat' was missing or altered. Restored to enforced form.",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.455Z",
+    "level": "warn",
+    "message": "Core rule 'Workspace Safety' was missing or altered. Restored to enforced form.",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.462Z",
+    "level": "info",
+    "message": "Saved 2 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.468Z",
+    "level": "info",
+    "message": "Saved 3 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.476Z",
+    "level": "info",
+    "message": "Created Cursorrule: Filesystem Hallucination Detection",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.483Z",
+    "level": "info",
+    "message": "Saved 4 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.491Z",
+    "level": "info",
+    "message": "Created Cursorrule: Proactive File Existence Check",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.497Z",
+    "level": "info",
+    "message": "Saved 5 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.504Z",
+    "level": "info",
+    "message": "Created Cursorrule: File Content Claim Validation",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.511Z",
+    "level": "info",
+    "message": "Saved 6 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.518Z",
+    "level": "info",
+    "message": "Created Cursorrule: File Modification Time Claim",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.526Z",
+    "level": "info",
+    "message": "Saved 7 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.533Z",
+    "level": "info",
+    "message": "Created Cursorrule: Directory Structure Claim",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.542Z",
+    "level": "info",
+    "message": "Saved 8 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.549Z",
+    "level": "info",
+    "message": "Created Cursorrule: File Size Claim",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.557Z",
+    "level": "info",
+    "message": "Saved 9 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.564Z",
+    "level": "info",
+    "message": "Created Cursorrule: Minimal Hallucination Detection",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.570Z",
+    "level": "info",
+    "message": "Saved 10 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.577Z",
+    "level": "info",
+    "message": "Created Cursorrule: Version Consistency Check",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.584Z",
+    "level": "info",
+    "message": "Saved 11 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.591Z",
+    "level": "info",
+    "message": "Created Cursorrule: Implementation Verification",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.598Z",
+    "level": "info",
+    "message": "Saved 12 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.605Z",
+    "level": "info",
+    "message": "Created Cursorrule: Task Completion Claim",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.612Z",
+    "level": "info",
+    "message": "Saved 13 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.619Z",
+    "level": "info",
+    "message": "Created Cursorrule: Audit Results Claim",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.626Z",
+    "level": "info",
+    "message": "Saved 14 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.634Z",
+    "level": "info",
+    "message": "Created Cursorrule: Compilation Status Claim",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.641Z",
+    "level": "info",
+    "message": "Saved 15 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.648Z",
+    "level": "info",
+    "message": "Created Cursorrule: Test Results Claim",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.655Z",
+    "level": "info",
+    "message": "Saved 16 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.662Z",
+    "level": "info",
+    "message": "Created Cursorrule: Hallucination Admission",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.669Z",
+    "level": "info",
+    "message": "Saved 17 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.676Z",
+    "level": "info",
+    "message": "Created Cursorrule: Vague Offer Detection",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.682Z",
+    "level": "info",
+    "message": "Saved 18 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.690Z",
+    "level": "info",
+    "message": "Created Cursorrule: Absolute Statement Detection",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.697Z",
+    "level": "info",
+    "message": "Saved 19 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.704Z",
+    "level": "info",
+    "message": "Created Cursorrule: Performance Claim Detection",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.711Z",
+    "level": "info",
+    "message": "Saved 20 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.717Z",
+    "level": "info",
+    "message": "Created Cursorrule: No Repetitive Confirmation or Stalling",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.725Z",
+    "level": "info",
+    "message": "Saved 21 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.733Z",
+    "level": "info",
+    "message": "Created Cursorrule: Full Verification Process Enforcement",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.742Z",
+    "level": "info",
+    "message": "Saved 22 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.750Z",
+    "level": "info",
+    "message": "Created Cursorrule: Incomplete Build Detection",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.757Z",
+    "level": "info",
+    "message": "Saved 23 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.765Z",
+    "level": "info",
+    "message": "Created Cursorrule: Verification Pipeline Reminder",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.773Z",
+    "level": "info",
+    "message": "Saved 24 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.781Z",
+    "level": "info",
+    "message": "Created Cursorrule: Auto Version Management",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.789Z",
+    "level": "info",
+    "message": "Saved 25 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.797Z",
+    "level": "info",
+    "message": "Created Cursorrule: AI Task Execution",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.881Z",
+    "level": "info",
+    "message": "Saved 26 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.890Z",
+    "level": "info",
+    "message": "Created Cursorrule: GitHub Workflow Management",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.900Z",
+    "level": "info",
+    "message": "Saved 27 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.909Z",
+    "level": "info",
+    "message": "Created Cursorrule: Product Discovery Protocol",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.918Z",
+    "level": "info",
+    "message": "Saved 28 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.926Z",
+    "level": "info",
+    "message": "Created Cursorrule: Beginner Guidance",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.934Z",
+    "level": "info",
+    "message": "Saved 29 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.942Z",
+    "level": "info",
+    "message": "Created Cursorrule: Error Recovery Assistance",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.951Z",
+    "level": "info",
+    "message": "Saved 30 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.960Z",
+    "level": "info",
+    "message": "Created Cursorrule: Best Practice Suggestions",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.967Z",
+    "level": "info",
+    "message": "Saved 31 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.975Z",
+    "level": "info",
+    "message": "Created Cursorrule: Dependency Management",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.983Z",
+    "level": "info",
+    "message": "Saved 32 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:19.991Z",
+    "level": "info",
+    "message": "Created Cursorrule: Testing Guidance",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:20.000Z",
+    "level": "info",
+    "message": "Saved 33 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:20.010Z",
+    "level": "info",
+    "message": "Created Cursorrule: Documentation Assistance",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:20.019Z",
+    "level": "info",
+    "message": "Saved 34 Cursorrules",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:20.028Z",
+    "level": "info",
+    "message": "Created Cursorrule: Prevent Premature Victory Declarations",
+    "sessionId": "session-20251123-115919"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:20.038Z",
+    "level": "info",
+    "message": "Sprint planner storage initialized",
+    "sessionId": "session-20251123-115919"
+  }
+]

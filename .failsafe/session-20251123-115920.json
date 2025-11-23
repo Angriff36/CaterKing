@@ -1,0 +1,29 @@
+[
+  {
+    "timestamp": "2025-11-23T19:59:20.047Z",
+    "level": "info",
+    "message": "No Project Management Extension found, using basic project tracking",
+    "sessionId": "session-20251123-115920"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:20.048Z",
+    "level": "info",
+    "message": "No Project Management Extension found, using basic project tracking",
+    "sessionId": "session-20251123-115920"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:20.062Z",
+    "level": "info",
+    "message": "Sprint templates loaded",
+    "data": {
+      "templateCount": 2
+    },
+    "sessionId": "session-20251123-115920"
+  },
+  {
+    "timestamp": "2025-11-23T19:59:20.068Z",
+    "level": "info",
+    "message": "Sprint planner storage initialized",
+    "sessionId": "session-20251123-115920"
+  }
+]

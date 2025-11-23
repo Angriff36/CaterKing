@@ -1,0 +1,74 @@
+[
+  {
+    "timestamp": "2025-11-23T21:29:21.232Z",
+    "level": "info",
+    "message": "No Project Management Extension found, using basic project tracking",
+    "sessionId": "session-20251123-132921"
+  },
+  {
+    "timestamp": "2025-11-23T21:29:21.233Z",
+    "level": "info",
+    "message": "Detected 143 installed extensions",
+    "sessionId": "session-20251123-132921"
+  },
+  {
+    "timestamp": "2025-11-23T21:29:21.242Z",
+    "level": "info",
+    "message": "Detected 143 installed extensions",
+    "sessionId": "session-20251123-132921"
+  },
+  {
+    "timestamp": "2025-11-23T21:29:21.249Z",
+    "level": "info",
+    "message": "Detected 143 installed extensions",
+    "sessionId": "session-20251123-132921"
+  },
+  {
+    "timestamp": "2025-11-23T21:29:21.256Z",
+    "level": "info",
+    "message": "Loaded 34 Cursorrules",
+    "sessionId": "session-20251123-132921"
+  },
+  {
+    "timestamp": "2025-11-23T21:29:21.262Z",
+    "level": "info",
+    "message": "Sprint templates loaded",
+    "data": {
+      "templateCount": 2
+    },
+    "sessionId": "session-20251123-132921"
+  },
+  {
+    "timestamp": "2025-11-23T21:29:21.269Z",
+    "level": "info",
+    "message": "Sprint planner storage initialized",
+    "sessionId": "session-20251123-132921"
+  },
+  {
+    "timestamp": "2025-11-23T21:29:21.277Z",
+    "level": "info",
+    "message": "No Project Management Extension found, using basic project tracking",
+    "sessionId": "session-20251123-132921"
+  },
+  {
+    "timestamp": "2025-11-23T21:29:21.285Z",
+    "level": "info",
+    "message": "No Project Management Extension found, using basic project tracking",
+    "sessionId": "session-20251123-132921"
+  },
+  {
+    "timestamp": "2025-11-23T21:29:21.294Z",
+    "level": "info",
+    "message": "Sprint templates loaded",
+    "data": {
+      "templateCount": 2
+    },
+    "sessionId": "session-20251123-132921"
+  },
+  {
+    "timestamp": "2025-11-23T21:29:21.301Z",
+    "level": "info",
+    "message": "Sprint planner storage initialized",
+    "sessionId": "session-20251123-132921"
+  }
+]
