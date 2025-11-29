@@ -11,6 +11,21 @@
     },
     {
       "path": "./libs/ui"
+    },
+    {
+      "path": "./libs/shared"
+    },
+    {
+      "path": "./libs/supabase"
+    },
+    {
+      "path": "./apps/prepchef"
+    },
+    {
+      "path": "./libs/shared/utils"
+    },
+    {
+      "path": "./libs/shared/types"
     }
   ]
 }

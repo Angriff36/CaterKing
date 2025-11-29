@@ -4,11 +4,11 @@
   "type": "module",
   "main": "./src/index.ts",
   "exports": {
+    "./global.css": "./src/styles/globals.css",
     ".": {
       "import": "./src/index.ts",
       "default": "./src/index.ts"
-    },
-    "./styles/globals.css": "./src/styles/globals.css"
+    }
   }
 }
 
